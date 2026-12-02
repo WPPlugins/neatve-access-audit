@@ -1,0 +1,836 @@
+# Copyright (C) 2026 Neatve
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Neatve Access Audit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/neatve-access-audit\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-10T21:15:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: neatve-access-audit\n"
+
+#. Plugin Name of the plugin
+#: neatve-access-audit.php
+msgid "Neatve Access Audit"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: neatve-access-audit.php
+msgid "https://wp.neatve.com/access-audit"
+msgstr ""
+
+#. Description of the plugin
+#: neatve-access-audit.php
+msgid "Finds and helps fix accessibility (WCAG 2.2) problems in your content: missing alt text, empty links, heading order, low contrast, unlabeled forms and more. Includes a media alt-text fixer and an accessibility statement generator."
+msgstr ""
+
+#. Author of the plugin
+#: neatve-access-audit.php
+msgid "Neatve"
+msgstr ""
+
+#. Author URI of the plugin
+#: neatve-access-audit.php
+msgid "https://neatve.com"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:54
+#: includes/class-nvaa-admin.php:55
+#: assets/src/admin.jsx:855
+#: assets/src/editor.jsx:207
+#: assets/src/editor.jsx:209
+msgid "Access Audit"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:71
+msgid "Open report"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:79
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:148
+msgid "Accessibility score"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:148
+msgid "Access"
+msgstr ""
+
+#: includes/class-nvaa-admin.php:174
+msgid "Not checked yet"
+msgstr ""
+
+#. translators: 1: score out of 100, 2: number of errors.
+#: includes/class-nvaa-admin.php:181
+#, php-format
+msgid "Score %1$d of 100, %2$d error"
+msgid_plural "Score %1$d of 100, %2$d errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-nvaa-rest.php:405
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-nvaa-rest.php:429
+msgid "This post has not been scanned yet."
+msgstr ""
+
+#: includes/class-nvaa-rest.php:444
+msgid "This content type is not being checked. You can turn it on in Settings."
+msgstr ""
+
+#: includes/class-nvaa-rest.php:515
+msgid "That is not an image."
+msgstr ""
+
+#: includes/class-nvaa-rest.php:531
+msgid "Write a short description first, or mark the image as decorative."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:40
+msgid "Image has no alt attribute"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:41
+msgid "Describe what the image shows or why it is there. If it is purely decorative, set an empty alt (alt=\"\")."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:46
+msgid "Alt text looks like a file name or a placeholder"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:47
+msgid "Screen readers will read this aloud. Replace it with a short description of the image."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:52
+msgid "Alt text is very long"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:53
+msgid "Keep alt text under about 150 characters. Put longer descriptions in a caption or the surrounding text."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:58
+msgid "Link has no accessible name"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:59
+msgid "Add visible link text, alt text on the linked image, or an aria-label that says where the link goes."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:64
+msgid "Link text does not describe the destination"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:65
+msgid "Phrases like \"click here\" or \"read more\" make no sense out of context. Describe where the link goes instead."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:70
+msgid "Link opens a new window without warning"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:71
+msgid "Tell people the link opens in a new tab, for example by adding \"(opens in a new tab)\" to the link text or aria-label."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:76
+msgid "Heading is empty"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:77
+msgid "Empty headings are announced by screen readers but say nothing. Add text or remove the heading."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:82
+msgid "Heading level skipped"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:83
+msgid "Headings should go down one level at a time (H2 then H3), so the page outline makes sense. Change the level, then restyle it if needed."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:88
+msgid "H1 used inside content"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:89
+msgid "Most themes already output the post title as the H1. Use H2 for the top level of your content."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:94
+msgid "Text contrast is too low"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:95
+msgid "Normal text needs a contrast ratio of at least 4.5:1 and large text at least 3:1. Darken the text or lighten the background."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:100
+msgid "Button has no accessible name"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:101
+msgid "Add text inside the button, or an aria-label if it only shows an icon."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:106
+msgid "Form field has no label"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:107
+msgid "Connect a <label for=\"...\"> to the field, wrap the field in a label, or add aria-label. Placeholder text is not a label."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:112
+msgid "Embedded frame has no title"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:113
+msgid "Add a title attribute that says what the embed is, for example title=\"Map of our office\"."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:118
+msgid "Table has no header cells"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:119
+msgid "Turn on the header row (or first column) so screen readers can tell which column each value belongs to."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:124
+msgid "Audio may play automatically"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:125
+msgid "Sound that starts on its own interferes with screen readers. Remove autoplay, or mute the video."
+msgstr ""
+
+#: includes/class-nvaa-rules.php:130
+msgid "Video has no captions track"
+msgstr ""
+
+#: includes/class-nvaa-rules.php:131
+msgid "Add a captions or subtitles track (a .vtt file) so deaf and hard-of-hearing visitors can follow it. Ignore this if the video has no speech."
+msgstr ""
+
+#. translators: %s: the alt text found on the image.
+#: includes/class-nvaa-scanner.php:197
+#, php-format
+msgid "Current alt: \"%s\""
+msgstr ""
+
+#. translators: %d: number of characters.
+#: includes/class-nvaa-scanner.php:200
+#, php-format
+msgid "%d characters"
+msgstr ""
+
+#. translators: %s: link text.
+#: includes/class-nvaa-scanner.php:223
+#, php-format
+msgid "Link text: \"%s\""
+msgstr ""
+
+#. translators: %d: heading level.
+#: includes/class-nvaa-scanner.php:246
+#, php-format
+msgid "Empty H%d"
+msgstr ""
+
+#. translators: 1: previous heading level, 2: this heading level.
+#: includes/class-nvaa-scanner.php:254
+#, php-format
+msgid "Jumps from H%1$d to H%2$d"
+msgstr ""
+
+#: includes/class-nvaa-scanner.php:291
+msgid "Image button needs alt text"
+msgstr ""
+
+#. translators: %s: placeholder text.
+#: includes/class-nvaa-scanner.php:303
+#, php-format
+msgid "Only a placeholder: \"%s\""
+msgstr ""
+
+#. translators: 1: actual ratio, 2: required ratio, 3: text colour, 4: background colour.
+#: includes/class-nvaa-scanner.php:419
+#, php-format
+msgid "Ratio %1$s:1, needs %2$s:1 (text %3$s on %4$s)"
+msgstr ""
+
+#. translators: %s: link URL.
+#: includes/class-nvaa-scanner.php:948
+#, php-format
+msgid "Goes to %s"
+msgstr ""
+
+#. translators: %s: host name of an embed.
+#: includes/class-nvaa-scanner.php:960
+#, php-format
+msgid "Embed from %s"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:55
+msgid "Please enter the name of your organization."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:58
+msgid "Please enter a valid contact email address."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:66
+msgid "Accessibility Statement"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:73
+msgid "You cannot edit the existing statement page."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:110
+msgid "fully conforms"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:111
+msgid "Fully conforms means that the content fully conforms to the standard without any exceptions."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:114
+msgid "does not yet conform"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:115
+msgid "Non-conformance means that significant parts of the content do not yet meet the standard. We are working to fix this."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:118
+msgid "partially conforms"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:119
+msgid "Partially conforms means that some parts of the content do not fully conform to the standard."
+msgstr ""
+
+#. translators: 1: organization name, 2: website host.
+#: includes/class-nvaa-statement.php:126
+#, php-format
+msgid "%1$s is committed to making %2$s accessible to everyone, including people with disabilities. We continually improve the user experience and apply the relevant accessibility standards."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:129
+msgid "Conformance status"
+msgstr ""
+
+#. translators: 1: website host, 2: conformance phrase such as "partially conforms".
+#: includes/class-nvaa-statement.php:132
+#, php-format
+msgid "The Web Content Accessibility Guidelines (WCAG) define requirements for designers and developers to improve accessibility. %1$s %2$s with WCAG 2.2 level AA."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:136
+msgid "Known limitations"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:137
+msgid "Despite our efforts, some content may not yet be fully accessible. These are the limitations we know about:"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:146
+msgid "Feedback and contact"
+msgstr ""
+
+#. translators: %s: email link.
+#: includes/class-nvaa-statement.php:149
+#, php-format
+msgid "If you run into an accessibility barrier on this site, please tell us. Email: %s"
+msgstr ""
+
+#. translators: %s: phone number.
+#: includes/class-nvaa-statement.php:154
+#, php-format
+msgid "Phone: %s"
+msgstr ""
+
+#. translators: %s: number of business days.
+#: includes/class-nvaa-statement.php:159
+#, php-format
+msgid "We aim to respond to accessibility feedback within %s business days."
+msgstr ""
+
+#: includes/class-nvaa-statement.php:162
+msgid "Technical approach"
+msgstr ""
+
+#: includes/class-nvaa-statement.php:163
+msgid "This website relies on HTML, CSS and JavaScript, together with WordPress, to work with the assistive technologies installed on your computer. Content is reviewed with automated checks and manual testing."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-nvaa-statement.php:167
+#, php-format
+msgid "This statement was last updated on %s."
+msgstr ""
+
+#: assets/src/admin.jsx:10
+msgid "Errors"
+msgstr ""
+
+#: assets/src/admin.jsx:11
+msgid "Warnings"
+msgstr ""
+
+#: assets/src/admin.jsx:12
+msgid "Notices"
+msgstr ""
+
+#: assets/src/admin.jsx:15
+#: assets/src/editor.jsx:18
+msgid "Error"
+msgstr ""
+
+#: assets/src/admin.jsx:16
+#: assets/src/editor.jsx:19
+msgid "Warning"
+msgstr ""
+
+#: assets/src/admin.jsx:17
+#: assets/src/editor.jsx:20
+msgid "Notice"
+msgstr ""
+
+#: assets/src/admin.jsx:30
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: assets/src/admin.jsx:42
+msgid "No score yet"
+msgstr ""
+
+#: assets/src/admin.jsx:43
+#, js-format
+msgid "Accessibility score: %d out of 100"
+msgstr ""
+
+#: assets/src/admin.jsx:74
+msgid "Pagination"
+msgstr ""
+
+#: assets/src/admin.jsx:76
+msgid "Previous"
+msgstr ""
+
+#: assets/src/admin.jsx:78
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: assets/src/admin.jsx:80
+msgid "Next"
+msgstr ""
+
+#: assets/src/admin.jsx:88
+msgid "No issues found. Nice work."
+msgstr ""
+
+#: assets/src/admin.jsx:103
+#, js-format
+msgid "WCAG %s"
+msgstr ""
+
+#: assets/src/admin.jsx:104
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: assets/src/admin.jsx:112
+msgid "Edit this image in the media library"
+msgstr ""
+
+#: assets/src/admin.jsx:176
+msgid "Scan progress"
+msgstr ""
+
+#: assets/src/admin.jsx:181
+#, js-format
+msgid "Checked %1$d of %2$d…"
+msgstr ""
+
+#: assets/src/admin.jsx:182
+msgid "Starting…"
+msgstr ""
+
+#: assets/src/admin.jsx:185
+msgid "Stop"
+msgstr ""
+
+#: assets/src/admin.jsx:190
+msgid "Scan all content again"
+msgstr ""
+
+#: assets/src/admin.jsx:190
+msgid "Scan my site"
+msgstr ""
+
+#: assets/src/admin.jsx:220
+msgid "Site accessibility score"
+msgstr ""
+
+#: assets/src/admin.jsx:224
+#, js-format
+msgid "%1$d of %2$d page checked."
+msgid_plural "%1$d of %2$d pages checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:229
+#, js-format
+msgid "%d page has no issues."
+msgid_plural "%d pages have no issues."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:234
+msgid "Run the first scan to see how your content does against WCAG 2.2. It checks posts and pages in small batches, so it is safe on any host."
+msgstr ""
+
+#: assets/src/admin.jsx:238
+#, js-format
+msgid "Last full scan: %s"
+msgstr ""
+
+#: assets/src/admin.jsx:257
+msgid "Most common problems"
+msgstr ""
+
+#: assets/src/admin.jsx:259
+msgid "No problems found in scanned content."
+msgstr ""
+
+#: assets/src/admin.jsx:276
+#, js-format
+msgid "Show pages with “%s”"
+msgstr ""
+
+#: assets/src/admin.jsx:280
+msgid "Fix alt text in bulk"
+msgstr ""
+
+#: assets/src/admin.jsx:294
+msgid "Automated checks find many common problems, but not all of them. Test key pages with a keyboard and a screen reader as well."
+msgstr ""
+
+#: assets/src/admin.jsx:351
+#, js-format
+msgid "Score %d"
+msgstr ""
+
+#: assets/src/admin.jsx:376
+msgid "Edit"
+msgstr ""
+
+#: assets/src/admin.jsx:380
+#: assets/src/editor.jsx:215
+msgid "Check again"
+msgstr ""
+
+#: assets/src/admin.jsx:424
+msgid "All problems"
+msgstr ""
+
+#: assets/src/admin.jsx:434
+msgid "Problem"
+msgstr ""
+
+#: assets/src/admin.jsx:444
+msgid "Content type"
+msgstr ""
+
+#: assets/src/admin.jsx:446
+msgid "All types"
+msgstr ""
+
+#: assets/src/admin.jsx:463
+msgid "Search titles"
+msgstr ""
+
+#: assets/src/admin.jsx:465
+msgid "Search"
+msgstr ""
+
+#: assets/src/admin.jsx:471
+msgid "Selected page"
+msgstr ""
+
+#: assets/src/admin.jsx:472
+#, js-format
+msgid "Selected: score %d"
+msgstr ""
+
+#: assets/src/admin.jsx:475
+msgid "Close"
+msgstr ""
+
+#: assets/src/admin.jsx:486
+msgid "No pages match. Either everything here is clean, or the filters are too narrow."
+msgstr ""
+
+#: assets/src/admin.jsx:487
+msgid "Nothing scanned yet. Start a scan from the Overview tab."
+msgstr ""
+
+#: assets/src/admin.jsx:494
+#, js-format
+msgid "%d page with problems, worst first."
+msgid_plural "%d pages with problems, worst first."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:524
+msgid "Marked as decorative."
+msgstr ""
+
+#: assets/src/admin.jsx:525
+msgid "Alt text saved."
+msgstr ""
+
+#: assets/src/admin.jsx:527
+#, js-format
+msgid "Also added to %d post."
+msgid_plural "Also added to %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:548
+msgid "Describe this image"
+msgstr ""
+
+#: assets/src/admin.jsx:549
+msgid "What would you tell someone who cannot see it? One short sentence is usually enough."
+msgstr ""
+
+#: assets/src/admin.jsx:558
+#, js-format
+msgid "Also add it where the image is used without alt text (%d post)"
+msgid_plural "Also add it where the image is used without alt text (%d posts)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:566
+msgid "Save"
+msgstr ""
+
+#: assets/src/admin.jsx:569
+msgid "It’s decorative"
+msgstr ""
+
+#: assets/src/admin.jsx:614
+msgid "Every image in your media library has alt text or is marked as decorative."
+msgstr ""
+
+#: assets/src/admin.jsx:621
+#, js-format
+msgid "%d image has no alt text."
+msgid_plural "%d images have no alt text."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin.jsx:623
+msgid "Existing alt texts in posts are never overwritten; only empty ones are filled in."
+msgstr ""
+
+#: assets/src/admin.jsx:671
+msgid "Accessibility statement"
+msgstr ""
+
+#: assets/src/admin.jsx:673
+msgid "Many laws, including the European Accessibility Act, expect sites to publish a statement that explains how accessible they are and how people can report problems. Answer a few questions and a draft page is created for you to review."
+msgstr ""
+
+#: assets/src/admin.jsx:675
+msgid "Organization name"
+msgstr ""
+
+#: assets/src/admin.jsx:676
+msgid "Contact email for accessibility feedback"
+msgstr ""
+
+#: assets/src/admin.jsx:677
+msgid "Phone (optional)"
+msgstr ""
+
+#: assets/src/admin.jsx:679
+msgid "How well does the site meet WCAG 2.2 AA?"
+msgstr ""
+
+#: assets/src/admin.jsx:683
+msgid "Fully conforms"
+msgstr ""
+
+#: assets/src/admin.jsx:684
+msgid "Partially conforms"
+msgstr ""
+
+#: assets/src/admin.jsx:685
+msgid "Does not conform yet"
+msgstr ""
+
+#: assets/src/admin.jsx:687
+msgid "Be honest. “Partially conforms” is the right answer for most sites."
+msgstr ""
+
+#: assets/src/admin.jsx:691
+msgid "Known limitations (one per line, optional)"
+msgstr ""
+
+#: assets/src/admin.jsx:701
+msgid "Reply time in business days"
+msgstr ""
+
+#: assets/src/admin.jsx:708
+msgid "Update statement page"
+msgstr ""
+
+#: assets/src/admin.jsx:708
+msgid "Create draft page"
+msgstr ""
+
+#: assets/src/admin.jsx:712
+msgid "Open page in editor"
+msgstr ""
+
+#: assets/src/admin.jsx:720
+msgid "Statement page updated."
+msgstr ""
+
+#: assets/src/admin.jsx:721
+msgid "Draft created. Review it, then publish and link it from your footer."
+msgstr ""
+
+#: assets/src/admin.jsx:724
+msgid "This generator gives you a solid starting point, not legal advice."
+msgstr ""
+
+#: assets/src/admin.jsx:760
+msgid "Settings saved. Run a new scan to apply them to existing content."
+msgstr ""
+
+#: assets/src/admin.jsx:770
+msgid "Content to check"
+msgstr ""
+
+#: assets/src/admin.jsx:776
+msgid "Behaviour"
+msgstr ""
+
+#: assets/src/admin.jsx:777
+msgid "Check content automatically when it is saved"
+msgstr ""
+
+#: assets/src/admin.jsx:778
+msgid "Show a score column in post and page lists"
+msgstr ""
+
+#: assets/src/admin.jsx:781
+msgid "Checks"
+msgstr ""
+
+#: assets/src/admin.jsx:782
+msgid "Turn off a check only if it does not apply to your site."
+msgstr ""
+
+#: assets/src/admin.jsx:795
+msgid "Save settings"
+msgstr ""
+
+#: assets/src/admin.jsx:820
+msgid "Overview"
+msgstr ""
+
+#: assets/src/admin.jsx:821
+msgid "Problems by page"
+msgstr ""
+
+#: assets/src/admin.jsx:824
+msgid "Image alt text"
+msgstr ""
+
+#: assets/src/admin.jsx:827
+msgid "Statement"
+msgstr ""
+
+#: assets/src/admin.jsx:830
+msgid "Settings"
+msgstr ""
+
+#: assets/src/admin.jsx:859
+msgid "Access Audit sections"
+msgstr ""
+
+#: assets/src/editor.jsx:51
+msgid "The check failed. Please try again."
+msgstr ""
+
+#: assets/src/editor.jsx:110
+msgid "out of 100"
+msgstr ""
+
+#: assets/src/editor.jsx:134
+msgid "Show block"
+msgstr ""
+
+#: assets/src/editor.jsx:138
+msgid "This comes from a shortcode, pattern or the theme, so it cannot be highlighted here."
+msgstr ""
+
+#. translators: 1: errors, 2: warnings, 3: notices.
+#: assets/src/editor.jsx:159
+#, js-format
+msgid "%1$d errors, %2$d warnings, %3$d notices"
+msgstr ""
+
+#: assets/src/editor.jsx:164
+msgid "No problems found in this content."
+msgstr ""
+
+#: assets/src/editor.jsx:212
+msgid "Checks this content, including unsaved changes, against common WCAG 2.2 problems."
+msgstr ""
+
+#: assets/src/editor.jsx:215
+msgid "Check this content"
+msgstr ""
+
+#. translators: %d: number of errors.
+#: assets/src/editor.jsx:246
+#, js-format
+msgid "Accessibility: %d error"
+msgid_plural "Accessibility: %d errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/editor.jsx:247
+msgid "Accessibility: no errors"
+msgstr ""
+
+#: assets/src/editor.jsx:248
+msgid "Accessibility"
+msgstr ""
+
+#. translators: 1: score, 2: errors, 3: warnings.
+#: assets/src/editor.jsx:259
+#, js-format
+msgid "Score %1$d/100 with %2$d errors and %3$d warnings."
+msgstr ""
+
+#: assets/src/editor.jsx:267
+msgid "Review problems"
+msgstr ""
